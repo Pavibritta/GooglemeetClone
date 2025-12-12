@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Google meet Tailwind CSS</title>
+    <link href="/src/output.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <nav
+        class="flex items-center justify-between h-16 px-3 sm:px-6 fixed top-0 w-full bg-white"
+      >
+        <!-- Left section -->
+        <div class="flex items-center gap-3">
+          <!-- Menu -->
+          <div
+            class="cursor-pointer hover:bg-gray-200 flex items-center justify-center rounded-full w-10 h-10"
+          >
+            <i class="fa-solid fa-bars text-xl"></i>
+          </div>
+
+          <!-- Logo -->
+          <div class="flex items-center gap-2">
+            <img
+              src="/assets/google-meet-icon.avif"
+              alt="Google Meet"
+              class="h-10 w-10 object-contain"
+            />
+            <p class="text-lg sm:text-xl font-semibold text-gray-500">
+              Google <span class="font-normal">Meet</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Right section -->
+        <div class="flex items-center gap-3 sm:gap-5 text-gray-600">
+          <!-- Time (hidden on very small screens) -->
+          <p class="hidden sm:block text-sm md:text-base">
+            19:05<span class="font-bold mx-1">•</span>Wed 10 Dec
+          </p>
+
+          <!-- Help -->
+          <div
+            class="w-8 h-8 border border-gray-500 rounded-full flex items-center justify-center cursor-pointer hover:bg-gray-100"
+          >
+            <i class="fa-solid fa-question text-sm"></i>
+          </div>
+
+          <!-- Icons (hide on small screens) -->
+          <div class="hidden sm:flex items-center gap-4">
+            <i class="fa-solid fa-exclamation text-xl cursor-pointer"></i>
+
+            <i class="fa-solid fa-grip text-xl cursor-pointer"></i>
+          </div>
+
+          <!-- Profile -->
+          <img
+            src="/assets/profilelogo.avif"
+            alt="Profile"
+            class="h-9 w-9 rounded-full cursor-pointer"
+          />
+        </div>
+      </nav>
+    </header>
+
+    <!--main-->
+    <main class="mt-16 min-h-[calc(100vh-4rem)]">
+      <div class="grid grid-cols-1 md:grid-cols-12 h-full">
+        <!-- Sidebar -->
+        <aside class="hidden md:block md:col-span-2 h-full">
+          <div class="sticky top-16 pt-6 px-4 space-y-6">
+            <!-- Meetings -->
+            <div
+              class="flex gap-3 p-3 bg-blue-50 items-center rounded-r-full text-blue-600 hover:bg-blue-100 cursor-pointer transition-colors"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="24px"
+                viewBox="0 -960 960 960"
+                width="24px"
+                fill="currentColor"
+                class="text-blue-600"
+              >
+                <path
+                  d="M360-300q-42 0-71-29t-29-71q0-42 29-71t71-29q42 0 71 29t29 71q0 42-29 71t-71 29ZM200-80q-33 0-56.5-23.5T120-160v-560q0-33 23.5-56.5T200-800h40v-80h80v80h320v-80h80v80h40q33 0 56.5 23.5T840-720v560q0 33-23.5 56.5T760-80H200Zm0-80h560v-400H200v400Zm0-480h560v-80H200v80Zm0 0v-80 80Z"
+                />
+              </svg>
+              <p class="font-semibold text-blue-600">Meetings</p>
+            </div>
+
+            <!-- Calls -->
+            <div
+              class="flex gap-3 p-3 items-center hover:bg-gray-100 rounded-lg cursor-pointer transition-colors"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="24px"
+                viewBox="0 -960 960 960"
+                width="24px"
+                fill="currentColor"
+              >
+                <path
+                  d="M320-400h240q17 0 28.5-11.5T600-440v-80l80 80v-240l-80 80v-80q0-17-11.5-28.5T560-720H320q-17 0-28.5 11.5T280-680v240q0 17 11.5 28.5T320-400ZM80-80v-720q0-33 23.5-56.5T160-880h640q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H240L80-80Zm126-240h594v-480H160v525l46-45Zm-46 0v-480 480Z"
+                />
+              </svg>
+              <p class="text-gray-700">Calls</p>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Main Content -->
+       <section class="md:col-span-10">
+  <div class="px-4 sm:px-6 lg:px-8 pt-8">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 gap-12 lg:gap-16 items-center">
+      <!-- Text Content -->
+      <div class="space-y-6">
+        <h1 class="text-4xl sm:text-5xl font-semibold text-gray-800 leading-tight">
+          Premium video meetings.
+          <br class="hidden sm:block" />
+          Now free for everyone.
+        </h1>
+
+        <p class="text-gray-600 text-lg max-w-xl">
+          We re-engineered the service we built for secure business meetings,
+          Google Meet, to make it free and available for all.
+        </p>
+
+        <!-- Action Buttons -->
+        <div class="space-y-4">
+          <!-- New Meeting Button -->
+          <button
+            class="flex items-center justify-center gap-3 bg-blue-600 text-white px-6 py-4 rounded-lg hover:bg-blue-700 transition-all duration-200 shadow-md hover:shadow-lg w-full sm:w-auto"
+          >
+            <i class="fa-solid fa-video"></i>
+            <span class="font-medium">New meeting</span>
+          </button>
+
+          <!-- Join Meeting Input -->
+          <div class="space-y-2">
+            <div class="flex flex-col sm:flex-row gap-4">
+              <div
+                class="flex items-center border border-gray-300 rounded-lg px-4 py-3 gap-3 focus-within:border-blue-500 focus-within:ring-2 focus-within:ring-blue-200 w-full"
+              >
+                <i class="fa-solid fa-keyboard text-gray-500"></i>
+                <input
+                  type="text"
+                  placeholder="Enter a code or link"
+                  class="outline-none w-full text-gray-700 placeholder-gray-400"
+                />
+              </div>
+              <button
+                class="px-6 py-3 text-blue-600 font-medium hover:bg-blue-50 rounded-lg transition-colors border border-blue-200"
+              >
+                Join
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Link -->
+        <div class="pt-4">
+          <p
+            class="text-blue-600 cursor-pointer hover:underline font-medium inline-flex items-center gap-2"
+          >
+            Learn more about Google Meet
+            <i class="fa-solid fa-arrow-right text-sm"></i>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+      </div>
+    </main>
+  </body>
+</html>
